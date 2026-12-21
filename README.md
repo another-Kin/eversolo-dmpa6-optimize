@@ -2,7 +2,9 @@
 
 ![DMP-A6 Optimize Banner](./assets/banner.png)
 
-A single, reversible **PowerShell** script that cleans up unused background bloat, reduces unnecessary network chatter, sharpens UI responsiveness, and keeps **TizenTube Cobalt** / **SmartTube** ready in the background on the **Eversolo DMP-A6** (Android 11 / RK3568) — **without root**.
+A single, reversible **PowerShell** script that cleans up unused background bloat, reduces unnecessary network chatter, sharpens UI responsiveness, and keeps **TizenTube Cobalt** / **SmartTube** ready in the background on the **Eversolo DMP-A6** (Android 11 / RK3568)
+# All feedback would be a huge help — feel free to open an issue or leave a comment if you run into anything or have suggestions!
+— **without root**.
 
 Before changing anything, it automatically writes a full JSON snapshot (`dmpa6-backup-*.json`) so you can revert to your exact previous state with one command.
 
